@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1029"
+   xml:space="preserve"
+   width="32"
+   height="32"
+   viewBox="0 0 32 32"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+     id="defs1033"><clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1043"><path
+         d="M 0,24 H 24 V 0 H 0 Z"
+         id="path1041" /></clipPath></defs><g
+     id="g1035"
+     transform="matrix(1.3333333,0,0,-1.3333333,0,32)"><g
+       id="g1037"><g
+         id="g1039"
+         clip-path="url(#clipPath1043)"><g
+           id="g1045"
+           transform="translate(18.1689,14.751)"><path
+             d="M 0,0 C 1.88,1.879 1.78,4.988 -0.302,6.736 -2.147,8.285 -4.927,7.995 -6.632,6.292 L -7.21,5.714 C -8.915,4.01 -9.206,1.232 -7.655,-0.611 c 1.749,-2.08 4.86,-2.181 6.741,-0.302 z"
+             style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path1047" /></g><g
+           id="g1049"
+           transform="translate(13.0093,12.2666)"><path
+             d="m 0,0 -5.011,-4.995 c -1.029,-1.028 -2.697,-1.028 -3.726,0 -1.03,1.028 -1.03,2.695 0,3.724 l 5.01,4.995"
+             style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path1051" /></g><g
+           id="g1053"
+           transform="translate(4.4946,7.5059)"><path
+             d="m 0,0 -2.387,-2.386 c -1.336,-1.336 -0.39,-3.62 1.499,-3.62 h 4.409 c 1.591,0 3.116,0.632 4.241,1.756 l 3,2.997 c 0.796,0.796 1.876,1.242 3.001,1.242 h 0.003 c 2.341,0 4.239,-1.897 4.239,-4.239 v -3.256"
+             style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path1055" /></g></g></g></g></svg>
